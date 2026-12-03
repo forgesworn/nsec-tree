@@ -7,6 +7,8 @@
 
 > Deterministic Nostr identity hierarchies. One master secret, unlimited identities.
 
+**Needs:** Node.js 22+, Deno, Bun or a browser. No network, no money, no account; you supply the master secret or mnemonic that Nostr keys are derived from.
+
 [![CI](https://github.com/forgesworn/nsec-tree/actions/workflows/ci.yml/badge.svg)](https://github.com/forgesworn/nsec-tree/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/nsec-tree.svg)](https://www.npmjs.com/package/nsec-tree)
 [![Context7](https://img.shields.io/badge/Context7-indexed-blue)](https://context7.com/forgesworn/nsec-tree)

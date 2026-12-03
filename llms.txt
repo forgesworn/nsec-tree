@@ -2,6 +2,8 @@
 
 > Nostr developers managing multiple identities need deterministic key derivation, but NIP-06 — now marked "unrecommended" — only standardises one primary key per mnemonic. nsec-tree derives unlimited unlinkable sub-identities from one master secret, with optional linkage proofs for selective disclosure and NIP-78 event publishing.
 
+Needs: Node.js 22+, Deno, Bun or a browser. No network, no money, no account; you supply the master secret or mnemonic that Nostr keys are derived from.
+
 nsec-tree is for Nostr application developers who need per-purpose or per-context identities — social, commerce, fleet management, throwaway — all recoverable from a single mnemonic or existing nsec. Unlike random key generation, every identity is deterministic and recoverable. Each identity is named by a readable purpose, and child identities are unlinkable by default.
 
 > **Alpha:** ForgeSworn Recovery Words v1 (`nsec-tree/recovery`, from `1.6.0`) is for integration testing. Its automated cross-language vectors pass, but the full Heartwood hardware recovery ceremony has not run. Use test keys and keep an independent backup.
